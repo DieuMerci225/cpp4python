@@ -111,6 +111,57 @@ int main(){
 </choices>
 
     </exercise>
+
+ <exercise xml:id="cpp-while-loop-parsons-exercise" label="cpp-while-loop-parsons">
+    <statement>
+        <p>
+            Construct a C++ program that uses a while loop to print "Hello, world" five times. 
+            Drag the blocks into the correct order on the right.
+        </p>
+    </statement>
+    <blocks>
+        <block order="1">
+            <cline>#include &lt;iostream&gt;</cline>
+            <cline>using namespace std;</cline>
+        </block>
+
+        <block order="2">
+            <cline>int main() {</cline>
+        </block>
+
+        <block order="3">
+            <cline>    int counter = 1;</cline>
+        </block>
+
+        <block order="4">
+            <choice correct="yes">
+                <cline>    while (counter &lt;= 5) {</cline>
+            </choice>
+            <choice correct="no">
+                <cline>    while (counter &gt;= 5) {</cline>
+            </choice>
+        </block>
+
+        <block order="5">
+            <cline>        cout &lt;&lt; "Hello, world" &lt;&lt; endl;</cline>
+        </block>
+
+        <block order="6">
+            <choice correct="yes">
+                <cline>        counter = counter + 1;</cline>
+            </choice>
+            <choice correct="no">
+                <cline>        counter = counter;</cline>
+            </choice>
+        </block>
+
+        <block order="7">
+            <cline>    }</cline>
+            <cline>    return 0;</cline>
+            <cline>}</cline>
+        </block>
+    </blocks>
+</exercise>   
 </reading-questions>
     </section>
 
